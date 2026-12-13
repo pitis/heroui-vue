@@ -32,11 +32,12 @@ provide(surfaceKey, computed(() => 'default' as const))
   <PopoverPortal>
     <RekaPopoverContent as-child :side="position.side" :align="position.align" :side-offset="sideOffset" v-bind="forwarded">
       <!-- `overlay`: adds data-entering / data-exiting, which drive the enter/exit animations -->
+      <!-- no max-height: .popover does not scroll, so its content would spill out of the box -->
       <Bridge
         overlay
         data-slot="popover"
         :class="popoverVariants().base()"
-        :style="overlayStyle('popover')"
+        :style="{ ...overlayStyle('popover'), maxHeight: undefined }"
         v-bind="$attrs"
       >
         <slot />

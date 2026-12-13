@@ -4,7 +4,7 @@
 
 - **Styling** is the official [`@heroui/styles`](https://www.npmjs.com/package/@heroui/styles) package, unmodified. Every component renders the same classes, `data-slot`s and state attributes as `@heroui/react` 3.2.9, so HeroUI's themes, CSS variables and class overrides work unchanged.
 - **Behaviour and accessibility** come from [Reka UI](https://reka-ui.com) (the Vue counterpart of the React Aria layer HeroUI uses): keyboard navigation, focus management, ARIA, dismissal, positioning.
-- **Version**: 3.2.9 is the port of `@heroui/react` 3.2.9 (with what React's 3.2.8 changed) and pins `@heroui/styles` 3.2.9. A fix on top of it adds a fourth number (3.2.9.1), so the first three keep naming the React release. The exception is 3.2.8 to 3.2.8.5: React's 3.2.7 plus the Vue-only parts below, on `@heroui/styles` 3.2.7.
+- **Version**: 3.2.9 is the port of `@heroui/react` 3.2.9 (with what React's 3.2.8 changed) and pins `@heroui/styles` 3.2.9. A fix on top of it adds a fourth number (3.2.9.1), so the first three keep naming the React release. When you upgrade, move `@heroui/styles` in your app to the same version: the markup and the CSS change together. The exception is 3.2.8 to 3.2.8.5: React's 3.2.7 plus the Vue-only parts below, on `@heroui/styles` 3.2.7.
 - **API**: HeroUI's component and prop names (`<Card.Header>`, `variant`, `isDisabled`…), adapted to Vue idioms (`v-model`, slots, events).
 
 ## Setup

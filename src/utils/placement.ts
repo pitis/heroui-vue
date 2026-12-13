@@ -16,8 +16,9 @@ export function sideAlign(placement: Placement = 'bottom') {
 /**
  * Inline style for a popper-positioned overlay element (popover, tooltip, menu, listbox…).
  * `name` is the Reka family, as in its `--reka-<name>-content-transform-origin` variable.
- * The z-index matches React Aria's; Reka copies it onto its positioning wrapper. So does the max-height, the room
- * between the trigger and the edge of the screen: a list longer than that scrolls inside the overlay.
+ * The z-index matches React Aria's; Reka copies it onto its positioning wrapper.
+ * The max-height is the room between the trigger and the edge of the screen: the styles of the pickers and menus scroll
+ * inside it. Popover and Tooltip turn it off, theirs do not scroll.
  */
 export function overlayStyle(name: string) {
   return {
