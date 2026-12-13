@@ -47,6 +47,9 @@ const formats = ref<string[]>(['bold'])
       </ToggleButton>
     </ToggleButtonGroup>
   </div>
+  <ToggleButton full-width>
+    Full width
+  </ToggleButton>
   <p class="text-sm text-muted">
     align: {{ align }} · formats: {{ formats.join(', ') || 'none' }}
   </p>

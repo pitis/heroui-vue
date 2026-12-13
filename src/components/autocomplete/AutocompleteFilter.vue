@@ -14,7 +14,8 @@ provide(collectionFilterKey, reactive({ query: '', filter: toRef(props, 'filter'
 </script>
 
 <template>
-  <div data-slot="autocomplete-filter" :class="autocompleteVariants().filter()">
+  <!-- no element in React: a column that shrinks, so in a short popover the list still scrolls -->
+  <div data-slot="autocomplete-filter" :class="autocompleteVariants().filter()" style="display: flex; flex-direction: column; min-height: 0">
     <slot />
   </div>
 </template>

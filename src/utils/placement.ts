@@ -16,10 +16,15 @@ export function sideAlign(placement: Placement = 'bottom') {
 /**
  * Inline style for a popper-positioned overlay element (popover, tooltip, menu, listbox…).
  * `name` is the Reka family, as in its `--reka-<name>-content-transform-origin` variable.
- * The z-index matches React Aria's; Reka copies it onto its positioning wrapper.
+ * The z-index matches React Aria's; Reka copies it onto its positioning wrapper. So does the max-height, the room
+ * between the trigger and the edge of the screen: a list longer than that scrolls inside the overlay.
  */
 export function overlayStyle(name: string) {
-  return { 'zIndex': 100000, '--trigger-anchor-point': `var(--reka-${name}-content-transform-origin)` }
+  return {
+    'zIndex': 100000,
+    'maxHeight': `var(--reka-${name}-content-available-height)`,
+    '--trigger-anchor-point': `var(--reka-${name}-content-transform-origin)`,
+  }
 }
 
 const ARROW_SIZE = 12

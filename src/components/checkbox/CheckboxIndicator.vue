@@ -25,8 +25,8 @@ const checkbox = inject(checkboxKey)!
       >
         <polyline points="1 9 7 14 15 4" />
       </svg>
+      <!-- always there: @heroui/styles fades it in and out -->
       <svg
-        v-if="checkbox.isIndeterminate.value"
         aria-hidden="true"
         data-slot="checkbox-default-indicator--indeterminate"
         fill="none"
