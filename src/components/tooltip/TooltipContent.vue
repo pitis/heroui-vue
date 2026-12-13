@@ -23,7 +23,8 @@ const sideOffset = useArrowOffset(hasArrow => props.offset ?? (hasArrow || props
 <template>
   <TooltipPortal>
     <RekaTooltipContent as-child :side="position.side" :align="position.align" :side-offset="sideOffset">
-      <Bridge overlay data-slot="tooltip" :class="tooltipVariants().base()" :style="overlayStyle('tooltip')" v-bind="$attrs">
+      <!-- no max-height: .tooltip does not scroll, so its content would spill out of the box -->
+      <Bridge overlay data-slot="tooltip" :class="tooltipVariants().base()" :style="{ ...overlayStyle('tooltip'), maxHeight: undefined }" v-bind="$attrs">
         <slot />
       </Bridge>
     </RekaTooltipContent>

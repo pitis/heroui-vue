@@ -11,6 +11,7 @@ const props = defineProps<{
   id?: string
   variant?: ToggleButtonVariants['variant']
   size?: ToggleButtonVariants['size']
+  fullWidth?: boolean
   isIconOnly?: boolean
   isDisabled?: boolean
 }>()
@@ -34,7 +35,7 @@ if (group && props.id == null)
       as="button"
       type="button"
       data-slot="toggle-button"
-      :class="toggleButtonVariants({ isIconOnly, size: size ?? group?.size.value, variant })"
+      :class="toggleButtonVariants({ fullWidth, isIconOnly, size: size ?? group?.size.value, variant })"
     >
       <slot />
     </Bridge>

@@ -5,6 +5,7 @@ import { DialogOverlay, DialogPortal } from 'reka-ui'
 import { computed, inject, shallowRef, toRef } from 'vue'
 import { useExitHold } from '../../utils/exit-hold'
 import { sheetKey } from './context'
+import { useKeyboardPadding } from './useKeyboardPadding'
 
 defineOptions({ inheritAttrs: false })
 
@@ -14,6 +15,7 @@ const sheet = inject(sheetKey)!
 const overlay = shallowRef<Element | null>(null)
 // stays mounted until the slide-out (Web Animations on Sheet.Content) and the fade-out finish
 const present = useExitHold(toRef(sheet, 'open'), () => overlay.value)
+const keyboardPadding = useKeyboardPadding(present)
 
 const vertical = computed(() => sheet.placement === 'top' || sheet.placement === 'bottom')
 // React Aria's Sheet lays the overlay out itself; @heroui/styles only styles the surfaces
@@ -24,6 +26,7 @@ const layout = computed(() => ({
   flexDirection: vertical.value ? 'column' as const : 'row' as const,
   justifyContent: sheet.placement === 'bottom' || sheet.placement === 'right' ? 'flex-end' : 'flex-start',
   alignItems: 'center',
+  '--sheet-scroll-padding-y': keyboardPadding.value,
 }))
 const fade = computed(() => (sheet.open ? 'heroui-sheet-backdrop 300ms ease-out' : 'heroui-sheet-backdrop 200ms ease-in reverse forwards'))
 </script>
