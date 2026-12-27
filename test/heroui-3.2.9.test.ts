@@ -1,6 +1,6 @@
 import type { Component, VNodeChild } from 'vue'
 import { flushPromises, mount } from '@vue/test-utils'
-import { Autocomplete, Checkbox, ColorPicker, ComboBox, DatePicker, DateRangePicker, Dropdown, Popover, Select, Sheet, ToggleButton, Tooltip } from 'heroui-vue'
+import { Autocomplete, Checkbox, ColorPicker, ComboBox, DatePicker, DateRangePicker, Dropdown, Popover, Select, Sheet, ToggleButton, Tooltip } from '@pitis/heroui-vue'
 import { afterEach, expect, test, vi } from 'vitest'
 import { h, nextTick, ref } from 'vue'
 

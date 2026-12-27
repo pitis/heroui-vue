@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Autocomplete, Label, ListBox, SearchField } from 'heroui-vue'
+import { Autocomplete, Label, ListBox, SearchField } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const languages = ['TypeScript', 'JavaScript', 'Python', 'Rust', 'Go', 'Kotlin', 'Swift', 'Ruby']

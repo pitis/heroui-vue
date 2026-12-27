@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Tooltip } from 'heroui-vue'
+import { Button, Tooltip } from '@pitis/heroui-vue'
 </script>
 
 <template>

@@ -2,7 +2,7 @@
 import type { DateValue } from '@internationalized/date'
 import type { TimeValue } from 'reka-ui'
 import { CalendarDate, Time } from '@internationalized/date'
-import { DateField, Description, FieldError, Label, TimeField } from 'heroui-vue'
+import { DateField, Description, FieldError, Label, TimeField } from '@pitis/heroui-vue'
 import { shallowRef } from 'vue'
 
 const birthday = shallowRef<DateValue>(new CalendarDate(1990, 5, 17))

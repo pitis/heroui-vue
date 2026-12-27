@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, Label, Switch, SwitchGroup } from 'heroui-vue'
+import { Description, Label, Switch, SwitchGroup } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const wifi = ref(true)

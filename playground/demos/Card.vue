@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Card, Separator, Surface } from 'heroui-vue'
+import { Button, Card, Separator, Surface } from '@pitis/heroui-vue'
 </script>
 
 <template>

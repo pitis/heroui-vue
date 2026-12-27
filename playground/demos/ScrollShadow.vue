@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ScrollShadow } from 'heroui-vue'
+import { ScrollShadow } from '@pitis/heroui-vue'
 </script>
 
 <template>

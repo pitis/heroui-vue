@@ -10,8 +10,7 @@
 ## Setup
 
 ```sh
-# prebuilt package from the GitHub release (see Releases for newer versions)
-pnpm add https://github.com/pitis/heroui-vue/releases/download/v3.2.9/heroui-vue-3.2.9.tgz @heroui/styles@3.2.9 reka-ui @internationalized/date
+pnpm add @pitis/heroui-vue @heroui/styles@3.2.9 reka-ui @internationalized/date
 pnpm add -D tailwindcss @tailwindcss/vite
 ```
 
@@ -23,7 +22,7 @@ pnpm add -D tailwindcss @tailwindcss/vite
 
 ```vue
 <script setup lang="ts">
-import { Button, Card } from 'heroui-vue'
+import { Button, Card } from '@pitis/heroui-vue'
 </script>
 
 <template>
@@ -101,7 +100,8 @@ The package is built one file per module, not as one bundle, so an app ships onl
 Releasing: bump `version` in `package.json`, commit, then
 
 ```sh
-pnpm build && pnpm pack && gh release create v<version> heroui-vue-<version>.tgz --generate-notes
+pnpm build && pnpm publish
+pnpm pack && gh release create v<version> pitis-heroui-vue-<version>.tgz --generate-notes
 ```
 
 `src/utils/bridge.ts` is the core: the element each Reka part renders through, which translates Reka's state attributes (`data-state="checked"`, `data-side`…) into the React Aria ones `@heroui/styles` selects on (`data-selected="true"`, `data-placement`, `data-entering`/`data-exiting`…).

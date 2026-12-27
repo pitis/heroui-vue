@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { InputOTP, REGEXP_ONLY_DIGITS } from 'heroui-vue'
+import { InputOTP, REGEXP_ONLY_DIGITS } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const code = ref('')

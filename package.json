@@ -1,9 +1,12 @@
 {
-  "name": "heroui-vue",
+  "name": "@pitis/heroui-vue",
   "version": "3.2.9",
   "description": "HeroUI v3 components for Vue 3, built on Reka UI and the official @heroui/styles",
   "license": "MIT",
   "repository": "github:pitis/heroui-vue",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "sideEffects": false,
   "files": [

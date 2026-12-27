@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { EmptyState } from 'heroui-vue'
+import { EmptyState } from '@pitis/heroui-vue'
 </script>
 
 <template>

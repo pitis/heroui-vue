@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ColorArea, ColorSlider, ColorSwatch, Label } from 'heroui-vue'
+import { ColorArea, ColorSlider, ColorSwatch, Label } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const color = ref('#0485f7')

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Label, Meter, ProgressBar, ProgressCircle } from 'heroui-vue'
+import { Label, Meter, ProgressBar, ProgressCircle } from '@pitis/heroui-vue'
 </script>
 
 <template>

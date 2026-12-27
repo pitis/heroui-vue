@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, FieldError, Label, Radio, RadioGroup } from 'heroui-vue'
+import { Description, FieldError, Label, Radio, RadioGroup } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const plan = ref('pro')

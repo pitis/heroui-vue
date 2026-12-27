@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { DateValue } from '@internationalized/date'
 import { CalendarDate } from '@internationalized/date'
-import { Calendar, DateField, DatePicker, Label } from 'heroui-vue'
+import { Calendar, DateField, DatePicker, Label } from '@pitis/heroui-vue'
 import { shallowRef } from 'vue'
 
 const date = shallowRef<DateValue>(new CalendarDate(2026, 11, 20))

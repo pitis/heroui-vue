@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Kbd } from 'heroui-vue'
+import { Kbd } from '@pitis/heroui-vue'
 </script>
 
 <template>

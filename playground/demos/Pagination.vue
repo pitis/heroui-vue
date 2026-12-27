@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Pagination } from 'heroui-vue'
+import { Pagination } from '@pitis/heroui-vue'
 import { computed, ref } from 'vue'
 
 const page = ref(4)

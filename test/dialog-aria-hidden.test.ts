@@ -1,5 +1,5 @@
 import { flushPromises, mount } from '@vue/test-utils'
-import { AlertDialog, Drawer, Modal, Sheet } from 'heroui-vue'
+import { AlertDialog, Drawer, Modal, Sheet } from '@pitis/heroui-vue'
 import { afterEach, expect, test } from 'vitest'
 import { h, nextTick, ref } from 'vue'
 

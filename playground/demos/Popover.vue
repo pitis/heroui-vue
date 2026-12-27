@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Popover } from 'heroui-vue'
+import { Button, Popover } from '@pitis/heroui-vue'
 </script>
 
 <template>

@@ -3,7 +3,7 @@ import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
   plugins: [vue()],
-  resolve: { alias: { 'heroui-vue': new URL('./src/index.ts', import.meta.url).pathname } },
+  resolve: { alias: { '@pitis/heroui-vue': new URL('./src/index.ts', import.meta.url).pathname } },
   build: {
     lib: { entry: 'src/index.ts', formats: ['es'], fileName: 'index' },
     rollupOptions: {

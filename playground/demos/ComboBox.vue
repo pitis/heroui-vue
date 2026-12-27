@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ComboBox, Description, Input, Label, ListBox } from 'heroui-vue'
+import { ComboBox, Description, Input, Label, ListBox } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const animals = [

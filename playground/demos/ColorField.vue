@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ColorField, ColorSwatch, Description, Label } from 'heroui-vue'
+import { ColorField, ColorSwatch, Description, Label } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const brand = ref('#17c964')

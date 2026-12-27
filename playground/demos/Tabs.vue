@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Tabs } from 'heroui-vue'
+import { Tabs } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const selected = ref('billing')

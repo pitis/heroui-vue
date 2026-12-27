@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Description, Dropdown, Header, Label, Menu, Separator } from 'heroui-vue'
+import { Button, Description, Dropdown, Header, Label, Menu, Separator } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const last = ref('')

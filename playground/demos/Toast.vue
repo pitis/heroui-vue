@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, toast, Toast } from 'heroui-vue'
+import { Button, toast, Toast } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const placement = ref<'bottom' | 'top end'>('bottom')

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Badge, Button } from 'heroui-vue'
+import { Badge, Button } from '@pitis/heroui-vue'
 
 const colors = ['default', 'accent', 'success', 'warning', 'danger'] as const
 </script>

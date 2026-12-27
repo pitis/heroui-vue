@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Link } from 'heroui-vue'
+import { Link } from '@pitis/heroui-vue'
 </script>
 
 <template>

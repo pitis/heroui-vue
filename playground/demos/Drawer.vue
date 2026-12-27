@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Drawer } from 'heroui-vue'
+import { Button, Drawer } from '@pitis/heroui-vue'
 </script>
 
 <template>

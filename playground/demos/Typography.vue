@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Code, Header, Heading, Paragraph, Prose, Typography } from 'heroui-vue'
+import { Code, Header, Heading, Paragraph, Prose, Typography } from '@pitis/heroui-vue'
 </script>
 
 <template>
@@ -14,7 +14,7 @@ import { Code, Header, Heading, Paragraph, Prose, Typography } from 'heroui-vue'
     <Typography type="body-xs" color="muted" weight="medium">
       Extra small, muted, medium weight.
     </Typography>
-    <Paragraph>Run <Code>pnpm add heroui-vue</Code> to install.</Paragraph>
+    <Paragraph>Run <Code>pnpm add @pitis/heroui-vue</Code> to install.</Paragraph>
     <Typography truncate class="w-48">
       This line is long enough that it gets truncated with an ellipsis.
     </Typography>

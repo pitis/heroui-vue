@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { CalendarDate } from '@internationalized/date'
-import { Calendar } from 'heroui-vue'
+import { Calendar } from '@pitis/heroui-vue'
 import { shallowRef } from 'vue'
 
 const date = shallowRef(new CalendarDate(2026, 11, 10))

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Modal } from 'heroui-vue'
+import { Button, Modal } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const examples = [

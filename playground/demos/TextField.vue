@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, FieldError, Input, Label, TextField } from 'heroui-vue'
+import { Description, FieldError, Input, Label, TextField } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const email = ref('')

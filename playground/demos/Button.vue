@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, ButtonGroup, CloseButton, Spinner } from 'heroui-vue'
+import { Button, ButtonGroup, CloseButton, Spinner } from '@pitis/heroui-vue'
 
 const variants = ['primary', 'secondary', 'tertiary', 'outline', 'ghost', 'danger', 'danger-soft'] as const
 </script>

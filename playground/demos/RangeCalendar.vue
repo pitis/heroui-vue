@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { DateRange } from 'reka-ui'
 import { CalendarDate } from '@internationalized/date'
-import { RangeCalendar } from 'heroui-vue'
+import { RangeCalendar } from '@pitis/heroui-vue'
 import { shallowRef } from 'vue'
 
 const range = shallowRef<DateRange>({ start: new CalendarDate(2026, 11, 9), end: new CalendarDate(2026, 11, 13) })

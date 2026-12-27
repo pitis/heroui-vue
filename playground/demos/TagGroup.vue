@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, Label, Tag, TagGroup } from 'heroui-vue'
+import { Description, Label, Tag, TagGroup } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const frameworks = ref(['Vue', 'Nuxt', 'Vite', 'Pinia'])

@@ -1,6 +1,6 @@
 import type { VNodeChild } from 'vue'
 import { flushPromises, mount } from '@vue/test-utils'
-import { AlertDialog, Autocomplete, Button, Checkbox, CloseButton, Description, Disclosure, Drawer, ListBox, Modal, Popover, provideStrings, Radio, RadioGroup, SearchField, Spinner, Switch, Toast, toast } from 'heroui-vue'
+import { AlertDialog, Autocomplete, Button, Checkbox, CloseButton, Description, Disclosure, Drawer, ListBox, Modal, Popover, provideStrings, Radio, RadioGroup, SearchField, Spinner, Switch, Toast, toast } from '@pitis/heroui-vue'
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import { defineComponent, h, nextTick } from 'vue'
 import { contains } from '../src/utils/filter'

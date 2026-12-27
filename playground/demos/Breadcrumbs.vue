@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Breadcrumbs } from 'heroui-vue'
+import { Breadcrumbs } from '@pitis/heroui-vue'
 </script>
 
 <template>

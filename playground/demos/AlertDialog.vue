@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { AlertDialog, Button } from 'heroui-vue'
+import { AlertDialog, Button } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const deleted = ref(false)

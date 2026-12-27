@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, Label, NumberField } from 'heroui-vue'
+import { Description, Label, NumberField } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const quantity = ref(2)

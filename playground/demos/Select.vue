@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, FieldError, Header, Label, ListBox, Select } from 'heroui-vue'
+import { Description, FieldError, Header, Label, ListBox, Select } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const country = ref<string>()

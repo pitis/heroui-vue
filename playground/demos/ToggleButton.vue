@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ToggleButton, ToggleButtonGroup } from 'heroui-vue'
+import { ToggleButton, ToggleButtonGroup } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const starred = ref(false)

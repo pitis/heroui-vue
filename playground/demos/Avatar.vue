@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Avatar, AvatarGroup, Badge } from 'heroui-vue'
+import { Avatar, AvatarGroup, Badge } from '@pitis/heroui-vue'
 
 const photo = 'https://i.pravatar.cc/150?img=5'
 const people = ['Ada Lovelace', 'Grace Hopper', 'Alan Turing', 'Linus Torvalds', 'Margaret Hamilton', 'Dennis Ritchie']

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Label, Slider } from 'heroui-vue'
+import { Label, Slider } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const volume = ref(30)

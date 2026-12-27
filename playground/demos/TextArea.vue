@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, FieldError, Label, TextArea, TextField } from 'heroui-vue'
+import { Description, FieldError, Label, TextArea, TextField } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const bio = ref('')

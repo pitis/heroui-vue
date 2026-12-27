@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Checkbox, CheckboxGroup, Description, FieldError, Label } from 'heroui-vue'
+import { Checkbox, CheckboxGroup, Description, FieldError, Label } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const accepted = ref(true)

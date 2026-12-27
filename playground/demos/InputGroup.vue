@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { InputGroup, Label, TextField } from 'heroui-vue'
+import { InputGroup, Label, TextField } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const price = ref('')

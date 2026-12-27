@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Accordion } from 'heroui-vue'
+import { Accordion } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const items = [

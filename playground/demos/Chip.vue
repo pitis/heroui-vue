@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Chip } from 'heroui-vue'
+import { Chip } from '@pitis/heroui-vue'
 
 const colors = ['default', 'accent', 'success', 'warning', 'danger'] as const
 const variants = ['primary', 'secondary', 'soft', 'tertiary'] as const

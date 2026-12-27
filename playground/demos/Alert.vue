@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Alert, Button } from 'heroui-vue'
+import { Alert, Button } from '@pitis/heroui-vue'
 
 const statuses = ['default', 'accent', 'success', 'warning', 'danger'] as const
 </script>

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Skeleton } from 'heroui-vue'
+import { Skeleton } from '@pitis/heroui-vue'
 </script>
 
 <template>

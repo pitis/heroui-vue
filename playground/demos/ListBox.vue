@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, Header, Label, ListBox } from 'heroui-vue'
+import { Description, Header, Label, ListBox } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const single = ref('inbox')

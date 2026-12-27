@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { type SortDescriptor, Chip, Table } from 'heroui-vue'
+import { type SortDescriptor, Chip, Table } from '@pitis/heroui-vue'
 import { computed, ref } from 'vue'
 
 const people = [

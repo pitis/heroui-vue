@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ColorSwatch, ColorSwatchPicker } from 'heroui-vue'
+import { ColorSwatch, ColorSwatchPicker } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const colors = ['#0485f7', '#17c964', '#f5a524', '#f31260', '#7828c880', 'transparent']

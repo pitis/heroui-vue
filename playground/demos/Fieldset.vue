@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Checkbox, Description, Fieldset, Form, Input, Label, Switch, TextArea, TextField } from 'heroui-vue'
+import { Button, Checkbox, Description, Fieldset, Form, Input, Label, Switch, TextArea, TextField } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const form = ref({ name: '', message: '', newsletter: true, terms: false })

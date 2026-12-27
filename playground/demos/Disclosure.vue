@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Disclosure, DisclosureGroup } from 'heroui-vue'
+import { Disclosure, DisclosureGroup } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const open = ref(false)

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Description, Label, SearchField } from 'heroui-vue'
+import { Description, Label, SearchField } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const query = ref('')

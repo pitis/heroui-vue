@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Button, Separator, ToggleButton, ToggleButtonGroup, Toolbar } from 'heroui-vue'
+import { Button, Separator, ToggleButton, ToggleButtonGroup, Toolbar } from '@pitis/heroui-vue'
 import { ref } from 'vue'
 
 const formats = ref<string[]>([])
