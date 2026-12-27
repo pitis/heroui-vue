@@ -1,6 +1,6 @@
 # heroui-vue
 
-[HeroUI v3](https://heroui.com) components for Vue 3.
+[HeroUI v3](https://heroui.com) components for Vue 3. Unofficial: not affiliated with or endorsed by HeroUI.
 
 - **Styling** is the official [`@heroui/styles`](https://www.npmjs.com/package/@heroui/styles) package, unmodified. Every component renders the same classes, `data-slot`s and state attributes as `@heroui/react` 3.2.9, so HeroUI's themes, CSS variables and class overrides work unchanged.
 - **Behaviour and accessibility** come from [Reka UI](https://reka-ui.com) (the Vue counterpart of the React Aria layer HeroUI uses): keyboard navigation, focus management, ARIA, dismissal, positioning.
